@@ -1,0 +1,21 @@
+# Virtual environment (thousands of library files, never upload)
+.venv/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Private student data: photos, face encodings (NEVER upload)
+data/
+*.pkl
+
+# Local database with attendance and student records
+*.db
+*.sqlite3
+
+# Generated reports
+exports/
+
+# Secrets and settings
+.env
+.vscode/
