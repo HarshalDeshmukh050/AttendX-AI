@@ -19,3 +19,4 @@ exports/
 # Secrets and settings
 .env
 .vscode/
+.venv*/
